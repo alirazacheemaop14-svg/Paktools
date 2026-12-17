@@ -1,0 +1,6 @@
+{
+  "name": "PakTools.pk - Free Online Tools for Pakistan",
+  "description": "Pakistan's free, fast, and trusted suite of 12 online tools including CV Maker, Urdu Translator, PKR Currency Converter, Image Resizer, PDF to JPG, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
